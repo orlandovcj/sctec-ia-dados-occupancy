@@ -103,7 +103,7 @@ O desenvolvimento está concentrado no notebook [`pipeline_ocupacao_iot.ipynb`](
 
 ## Vídeo de Apresentação
 
-- **Link do vídeo (YouTube):** `[Inserir aqui o link público do YouTube após a gravação]`
+- **Link do vídeo (YouTube):** `[https://youtu.be/bAI8qPcmqfc]`
 
 ---
 
